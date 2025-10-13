@@ -45,7 +45,7 @@ const Contact = () => {
 		<div>
 		 <h3>Contact Us</h3>
 		 <p>(555) 987-6543</p>
-		 <p>velvet-pout@cocktail.com</p>
+		 <p>velvet-pour@cocktail.com</p>
 		</div>
 		
 		<div>
