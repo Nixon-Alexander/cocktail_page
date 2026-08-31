@@ -1,0 +1,15 @@
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: my-react-node-app
+
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+
+    environment:
+      NODE_ENV: production
